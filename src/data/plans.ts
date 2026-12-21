@@ -22,7 +22,7 @@ export const phonePlans: PhonePlan[] = [
     id: "1",
     provider: {
       name: "Orange",
-      logo: "/placeholder.svg"
+      logo: import.meta.env.BASE_URL + "placeholder.svg"
     },
     name: "5G Débutant",
     price: 19.99,
@@ -39,7 +39,7 @@ export const phonePlans: PhonePlan[] = [
     id: "2",
     provider: {
       name: "SFR",
-      logo: "/placeholder.svg"
+      logo: import.meta.env.BASE_URL + "placeholder.svg"
     },
     name: "4G Liberté",
     price: 14.99,
@@ -54,7 +54,7 @@ export const phonePlans: PhonePlan[] = [
     id: "3",
     provider: {
       name: "Bouygues Telecom",
-      logo: "/placeholder.svg"
+      logo: import.meta.env.BASE_URL + "placeholder.svg"
     },
     name: "Premium 5G",
     price: 24.99,
@@ -70,7 +70,7 @@ export const phonePlans: PhonePlan[] = [
     id: "4",
     provider: {
       name: "Free Mobile",
-      logo: "/placeholder.svg"
+      logo: import.meta.env.BASE_URL + "placeholder.svg"
     },
     name: "Free Mini",
     price: 9.99,
@@ -85,7 +85,7 @@ export const phonePlans: PhonePlan[] = [
     id: "5",
     provider: {
       name: "Free Mobile",
-      logo: "/placeholder.svg"
+      logo: import.meta.env.BASE_URL + "placeholder.svg"
     },
     name: "Free Illimité",
     price: 19.99,
@@ -100,7 +100,7 @@ export const phonePlans: PhonePlan[] = [
     id: "6",
     provider: {
       name: "Orange",
-      logo: "/placeholder.svg"
+      logo: import.meta.env.BASE_URL + "placeholder.svg"
     },
     name: "Orange Basique",
     price: 12.99,
@@ -115,7 +115,7 @@ export const phonePlans: PhonePlan[] = [
     id: "7",
     provider: {
       name: "SFR",
-      logo: "/placeholder.svg"
+      logo: import.meta.env.BASE_URL + "placeholder.svg"
     },
     name: "SFR Ultra",
     price: 29.99,
@@ -131,7 +131,7 @@ export const phonePlans: PhonePlan[] = [
     id: "8",
     provider: {
       name: "Bouygues Telecom",
-      logo: "/placeholder.svg"
+      logo: import.meta.env.BASE_URL + "placeholder.svg"
     },
     name: "Bouygues Light",
     price: 8.99,
@@ -163,18 +163,18 @@ export const initialFilterOptions: FilterOptions = {
 export const providers = [
   {
     name: "Orange",
-    logo: "/placeholder.svg"
+    logo: import.meta.env.BASE_URL + "placeholder.svg"
   },
   {
     name: "SFR",
-    logo: "/placeholder.svg"
+    logo: import.meta.env.BASE_URL + "placeholder.svg"
   },
   {
     name: "Bouygues Telecom",
-    logo: "/placeholder.svg"
+    logo: import.meta.env.BASE_URL + "placeholder.svg"
   },
   {
     name: "Free Mobile",
-    logo: "/placeholder.svg"
+    logo: import.meta.env.BASE_URL + "placeholder.svg"
   }
 ];

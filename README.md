@@ -2,13 +2,19 @@
 
 Compare mobile and internet plans across providers.
 
+**[Open the live demo](https://ghostland-dev.github.io/telecom-comparisense-v2/)**
+
+![Screenshot of Telecom ComparisSense](docs/screenshot.png)
+
+The interface is in French. This is a front-end prototype: the names, figures and offers on its pages are sample data.
+
 ## Features
 
 - Plan comparison
 - Provider pages and guides
 - Clerk authentication
 
-## Tech Stack
+## Tech stack
 
 - Vite
 - React
@@ -19,7 +25,7 @@ Compare mobile and internet plans across providers.
 - React Router
 - Clerk
 
-## Getting Started
+## Getting started
 
 ```bash
 git clone https://github.com/ghostland-dev/telecom-comparisense-v2.git
@@ -34,19 +40,10 @@ Other scripts:
 - `npm run lint`: eslint .
 - `npm run preview`: vite preview
 
-## Deploy
-
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fghostland-dev%2Ftelecom-comparisense-v2)
-
-Click the button to deploy your own copy on Vercel in one step.
-
-Set these environment variables in the Vercel project settings (see `.env.example`):
-
-- `VITE_CLERK_PUBLISHABLE_KEY`
-
 ## Author
 
-**Ismail.M**, Software Engineer & DevOps
+**Ismail Mouyahada**, software and DevOps engineer
 
-- GitHub: [@ghostland-dev](https://github.com/ghostland-dev)
-- Website: [ismail-mouyahada.com](https://www.ismail-mouyahada.com)
+- [GitHub](https://github.com/ghostland-dev)
+- [LinkedIn](https://www.linkedin.com/in/ismail-mouyahada/)
+- [Website](https://www.ismail-mouyahada.com)

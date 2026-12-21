@@ -7,28 +7,28 @@ const guides = [
     id: 1,
     title: "Comment choisir le bon forfait mobile ?",
     excerpt: "Découvrez les critères essentiels pour sélectionner un forfait adapté à vos besoins et à votre budget.",
-    image: "/placeholder.svg",
+    image: import.meta.env.BASE_URL + "placeholder.svg",
     date: "12 Juin 2023"
   },
   {
     id: 2,
     title: "5G vs 4G : Quelles différences ?",
     excerpt: "Comprendre les avantages et inconvénients des réseaux 5G par rapport à la 4G pour faire un choix éclairé.",
-    image: "/placeholder.svg",
+    image: import.meta.env.BASE_URL + "placeholder.svg",
     date: "3 Mai 2023"
   },
   {
     id: 3,
     title: "Forfaits sans engagement vs avec engagement",
     excerpt: "Analysez les avantages et inconvénients des deux types de forfaits pour prendre la meilleure décision.",
-    image: "/placeholder.svg",
+    image: import.meta.env.BASE_URL + "placeholder.svg",
     date: "27 Avril 2023"
   },
   {
     id: 4,
     title: "Optimiser sa consommation de données mobiles",
     excerpt: "Astuces pratiques pour réduire votre consommation de données et éviter les suppléments.",
-    image: "/placeholder.svg",
+    image: import.meta.env.BASE_URL + "placeholder.svg",
     date: "15 Mars 2023"
   }
 ];
